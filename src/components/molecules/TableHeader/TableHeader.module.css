@@ -1,0 +1,12 @@
+.header {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+
+  background: #23232f;
+
+  border-radius: 8px;
+
+  padding: 14px 20px;
+
+  margin-bottom: 10px;
+}

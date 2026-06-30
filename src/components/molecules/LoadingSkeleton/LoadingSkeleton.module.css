@@ -1,0 +1,32 @@
+.container {
+  padding: 20px;
+}
+
+.row {
+  height: 48px;
+
+  border-radius: 8px;
+
+  margin-bottom: 12px;
+
+  background: linear-gradient(
+    90deg,
+    #2a2b38 25%,
+    #3a3b4d 50%,
+    #2a2b38 75%
+  );
+
+  background-size: 200% 100%;
+
+  animation: loading 1.2s infinite;
+}
+
+@keyframes loading {
+  from {
+    background-position: 200%;
+  }
+
+  to {
+    background-position: -200%;
+  }
+}

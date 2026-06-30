@@ -1,0 +1,20 @@
+.title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #f5f5f7;
+}
+
+.header {
+  font-size: 12px;
+  color: #7f8194;
+}
+
+.body {
+  font-size: 14px;
+  color: #cfd0d8;
+}
+
+.caption {
+  font-size: 12px;
+  color: #7f8194;
+}

@@ -1,0 +1,45 @@
+.container {
+  min-height: 100vh;
+
+  background: #16161f;
+
+  display: flex;
+
+  justify-content: center;
+
+  padding: 40px;
+}
+
+.card {
+  width: 100%;
+
+  max-width: 1200px;
+
+  background: #1a1a24;
+
+  border: 1px solid #2a2b36;
+
+  border-radius: 12px;
+
+  padding: 24px;
+}
+
+.titleContainer {
+  display: flex;
+
+  align-items: center;
+
+  gap: 6px;
+
+  margin-bottom: 20px;
+}
+
+.infoIcon {
+  color: #7f8194;
+
+  font-size: 15px;
+}
+
+.table {
+  margin-top: 10px;
+}

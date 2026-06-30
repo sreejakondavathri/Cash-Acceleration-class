@@ -1,0 +1,35 @@
+import type { Contract, CashKick } from "../types/cashAcceleration.types";
+
+export const contracts: Contract[] = [
+  {
+    id: "1",
+    name: "Contract 1",
+    type: "Monthly",
+    perPayment: "$12,000.25",
+    termLength: "12 months",
+    fee: "12.0% fee",
+    paymentAmount: "$126,722.64",
+    financedAmount: "$63,380.00",
+  },
+  {
+    id: "2",
+    name: "Contract 2",
+    type: "Monthly",
+    perPayment: "$6,000.00",
+    termLength: "12 months",
+    fee: "12.0% fee",
+    paymentAmount: "$23,277.36",
+    financedAmount: "$63,380.00",
+  },
+];
+
+export const cashKicks: CashKick[] = [
+  {
+    id: "1",
+    name: "My first advance",
+    status: "Pending",
+    maturity: "Apr 03, 2022",
+    totalReceived: "$150,000.00",
+    totalFinanced: "$170,454.55",
+  },
+];

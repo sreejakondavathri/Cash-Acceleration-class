@@ -1,0 +1,15 @@
+.row {
+  display: grid;
+
+  grid-template-columns: repeat(5, 1fr);
+
+  padding: 18px 20px;
+}
+
+.multiLineCell {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 2px;
+}

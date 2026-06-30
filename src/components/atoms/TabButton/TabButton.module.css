@@ -1,0 +1,14 @@
+.tab {
+  background: #262638;
+  border: 1px solid #3b3b4b;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.active {
+  background: #342f52;
+  border-color: #8c7cf7;
+  color: #b6abff;
+}
